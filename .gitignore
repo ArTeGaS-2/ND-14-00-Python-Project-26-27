@@ -19,3 +19,12 @@ data/
 *_transcript.txt
 *_transcript.json
 *_summary.txt
+
+# Локальні файли викладача
+key.txt
+.luna/
+LunaAgent.exe
+CurrentPromptDon'tRead.txt
+Next_Step.txt
+Temp.txt
+MEMORY.md
