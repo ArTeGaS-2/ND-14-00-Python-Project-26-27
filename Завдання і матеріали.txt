@@ -1,0 +1,17 @@
+
+
+https://developers.openai.com/api/docs/models/gpt-6-luna              - Легка модель міркування і генерації тексту,
+                                                                        є ядром агента
+https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini   - Міркуюча голосова модель
+https://developers.openai.com/api/docs/models/gpt-transcribe          - Модель Audio-to-text для голосу
+
+https://developers.openai.com/api/docs/models/gpt-live-1.1            - Дуплексна голосова модель
+https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst  - Модель для складних зображень
+https://developers.openai.com/api/docs/models/gpt-image-2.6-flare     - Модель для швидких задач з меншою якістю
+
+Стаття про кешування:
+https://developers.openai.com/api/docs/guides/keep-prefix-unchanged
+
+1. Ознайомитись з сторінками і спеціфікою нових моделей
+2. Творити ізольовані виклики моделей щоб побачити як вони працюють і виправити потенційні проблеми
+3. Підключити до вашого агента новий функціонал
