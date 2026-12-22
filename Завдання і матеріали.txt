@@ -5,7 +5,7 @@ https://developers.openai.com/api/docs/models/gpt-6-luna              - Легк
 https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini   - Міркуюча голосова модель
 https://developers.openai.com/api/docs/models/gpt-transcribe          - Модель Audio-to-text для голосу
 
-https://developers.openai.com/api/docs/models/gpt-live-1.1            - Дуплексна голосова модель
+https://developers.openai.com/api/docs/models/gpt-live-1.2            - Дуплексна голосова модель
 https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst  - Модель для складних зображень
 https://developers.openai.com/api/docs/models/gpt-image-2.6-flare     - Модель для швидких задач з меншою якістю
 

@@ -1,0 +1,38 @@
+GPT-Live-1.2 API | 48 вбудованих голосів | 20 грудня 2026 року
+
+* Голос додано 18 грудня 2026 року. У параметрі session.audio.output.voice
+  вказуйте назву без зірочки.
+
+Мова й регіон                  | Жіночі голоси   | Чоловічі голоси
+-------------------------------+-----------------+-----------------
+Англійська (Північна Америка)  | gleam           | meridian
+Англійська (південь США)       | delta           | cinder
+Англійська (Велика Британія)   | halo            | vesper
+Англійська (Австралія)         | pearl, quartz   | ripple
+Англійська (Ірландія)          | willow          | stone
+Англійська (Індія)             | aabha*          | —
+Англійська (Філіппіни)         | —               | beacon
+Арабська (Єгипет)              | yomna*          | nader*
+Гінді                          | nira            | —
+Іспанська (Аргентина)          | calandria       | compas, hornero
+Іспанська (Іспанія)            | senda*          | lino*
+Іспанська (Мексика)            | luciernaga      | destello
+Китайська (мандаринська)       | bailin*         | tanyang*
+Корейська                      | noeul           | sandeul*
+Німецька                       | nuri, juni      | flitz
+Португальська (Бразилія)       | bossa           | tempo
+Турецька                       | yaz*            | orkun*
+Французька                     | brise           | sillage
+Японська                       | harema          | shida
+
+Класичні голоси Realtime (10)
+
+alloy       ash         ballad      cedar       coral
+echo        marin       sage        shimmer     verse
+
+Мова й регіон описують особливості вимови голосу.
+
+Джерела
+https://developers.openai.com/api/docs/guides/live-conversations#voice-options
+https://developers.openai.com/api/reference/resources/live/methods/create/
+https://developers.openai.com/api/docs/changelog
